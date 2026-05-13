@@ -1,0 +1,47 @@
+[
+  {
+    "topic": "Describe a memorable trip you have taken.",
+    "prompts": [
+      "Where did you go?",
+      "What did you do there?",
+      "Why was it memorable?"
+    ],
+    "related_question": "Why do people enjoy traveling to new places?"
+  },
+  {
+    "topic": "Describe a book you recently read.",
+    "prompts": [
+      "What was the book about?",
+      "Why did you choose it?",
+      "Would you recommend it to others?"
+    ],
+    "related_question": "How can reading help people in their daily lives?"
+  },
+  {
+    "topic": "Describe a teacher who inspired you.",
+    "prompts": [
+      "Who is this teacher?",
+      "What made them inspiring?",
+      "How did they influence you?"
+    ],
+    "related_question": "What qualities make a teacher effective?"
+  },
+  {
+    "topic": "Describe a goal you want to achieve.",
+    "prompts": [
+      "What is your goal?",
+      "Why is it important to you?",
+      "How are you planning to achieve it?"
+    ],
+    "related_question": "Why is goal-setting important for success?"
+  },
+  {
+    "topic": "Describe a skill you would like to learn.",
+    "prompts": [
+      "What skill is it?",
+      "Why would you like to learn it?",
+      "How will it benefit you in the future?"
+    ],
+    "related_question": "How can learning new skills help people in their careers?"
+  }
+]

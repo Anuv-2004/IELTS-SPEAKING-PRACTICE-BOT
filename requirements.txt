@@ -1,0 +1,6 @@
+streamlit
+openai-whisper
+openai
+python-docx
+streamlit-audiorecorder
+pyttsx3
